@@ -1,81 +1,96 @@
+<h1 align="center">Hi, I’m Khadija Aassi</h1>
 
-<h1 align="center">Hi there! I'm Khadija👋</h1>
+<p align="center"><strong>Analytics Engineering · Data Engineering</strong></p>
 
-<img src="https://i.imgur.com/ImgMbNV.gif" alt="welcome to my github" width="100%">
-<p style="padding: 20px; font-size: 16px">
-
-
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="github-data-flow-sombre.gif">
+  <source media="(prefers-color-scheme: light)" srcset="github-data-flow-clair.gif">
+  <img alt="Animated data flow from ingestion and transformation to analytics" src="github-data-flow-clair.gif" width="100%">
+</picture>
 
 ## About me
 
+I work at the intersection of analytics engineering, data engineering and business intelligence, with a focus on building reliable data pipelines and scalable analytical models.
 
-<p>
+At Decathlon Digital, I worked on production data transformations, pipeline orchestration, performance optimization and the development of business KPIs.
 
+My background in entrepreneurship, software engineering and Data & AI shapes the way I approach data: combining technical rigor with a pragmatic, business-oriented mindset.
 
-I am an enthusiastic student with a strong foundation in programming and web development. My education at Holberton School, where I studied languages and tools such as C, Python, HTML, CSS, JavaScript, Docker, and VSCode, has provided me with a diverse and solid technical skill set.
+I value clean architecture, data quality, automation and building solutions that make data genuinely useful.
 
-I am currently gaining practical experience as a Data Analyst Apprentice at Decathlon, where I'm applying my skills to real-world projects.
-</p>
+## Core technologies
 
-#### My Journey So Far
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logoColor=white&logo=python) ![SQL](https://img.shields.io/badge/SQL-334155?style=for-the-badge&logoColor=white) ![dbt](https://img.shields.io/badge/dbt-B93820?style=for-the-badge&logoColor=white&logo=dbt) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017C8E?style=for-the-badge&logoColor=white&logo=apacheairflow)
 
-My career path is quite unconventional, but it’s a journey I'm proud of. After studying English Literature, I dedicated several years to homeschooling my children, This period taught me invaluable skills such as multitasking, organization, and resilience, which I now bring to my journey in tech.
+## Tech stack
 
-In October 2023, I took a leap of faith and began my studies at <a href="https://www.holbertonschool.com/" target="_blank">Holberton School</a> to start a new career in technology, where I built a strong foundation in core programming languages particularly with Python.
+### Data Engineering & Processing
 
-In October 2024, I furthered my education at <a href="https://simplon.co/formation/ecole-ia-microsoft/23" target="_blank">Simplon's Microsoft AI School</a>. This exciting opportunity allowed me to specialize in Data and AI development, opening new doors for professional growth.
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logoColor=white&logo=pandas) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logoColor=white&logo=numpy) ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-C94718?style=flat-square&logoColor=white&logo=apachespark) ![PySpark](https://img.shields.io/badge/PySpark-C94718?style=flat-square&logoColor=white&logo=apachespark) ![Scrapy](https://img.shields.io/badge/Scrapy-487048?style=flat-square&logoColor=white&logo=scrapy) ![Beautiful Soup](https://img.shields.io/badge/Beautiful%20Soup-555C66?style=flat-square&logoColor=white)
 
-September 2025 marks a new chapter as I joined <a href="https://digital.decathlon.net/" target="_blank">Decathlon</a> as a Data Analyst Apprentice. This role allows me to apply my academic knowledge to real-world projects and grow as a professional.
+### Databases & Data Platforms
 
-#### Future Ambitions
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logoColor=white&logo=postgresql) ![MySQL](https://img.shields.io/badge/MySQL-006A8A?style=flat-square&logoColor=white&logo=mysql) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logoColor=white&logo=sqlite) ![MongoDB](https://img.shields.io/badge/MongoDB-246B36?style=flat-square&logoColor=white&logo=mongodb) ![Redis](https://img.shields.io/badge/Redis-B12E2E?style=flat-square&logoColor=white&logo=redis) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-B51F27?style=flat-square&logoColor=white&logo=sqlalchemy) ![SQLModel](https://img.shields.io/badge/SQLModel-2D4F65?style=flat-square&logoColor=white)
 
-I am committed to a lifelong journey of learning and growth in the tech industry. As I continue my training at Simplon's Microsoft AI School and my apprenticeship at Decathlon, I aim to expand my knowledge in data and AI. My goal is to work on projects that have a meaningful impact and to collaborate with passionate professionals who challenge me to grow.
+### Data Platforms — Hands-on Practice
 
-#### What Drives Me
+![Databricks](https://img.shields.io/badge/Databricks-CB3B31?style=flat-square&logoColor=white&logo=databricks) ![Snowflake](https://img.shields.io/badge/Snowflake-167AA3?style=flat-square&logoColor=white&logo=snowflake)
 
-My unconventional path has taught me that the most valuable skills are not always taught in a classroom. The resilience and adaptability I gained from homeschooling and my background in literature are what truly fuel my passion for tech. I am driven by the challenge of turning complex data into clear, actionable insights and am excited to bring my unique blend of human understanding and technical expertise to future projects.
+### Business Intelligence & Observability
 
-</p>
+![Tableau](https://img.shields.io/badge/Tableau-1F4D70?style=flat-square&logoColor=white&logo=tableau) ![Power BI](https://img.shields.io/badge/Power%20BI-E7B608?style=flat-square&logoColor=black&logo=powerbi) ![Grafana](https://img.shields.io/badge/Grafana-C75811?style=flat-square&logoColor=white&logo=grafana) ![Prometheus](https://img.shields.io/badge/Prometheus-C43E26?style=flat-square&logoColor=white&logo=prometheus) ![Streamlit](https://img.shields.io/badge/Streamlit-CA3944?style=flat-square&logoColor=white&logo=streamlit)
 
-##  Tech Stack
+### Cloud & Infrastructure
 
-| **Category**                      | **Technologies** |
-|------------------------------------|-----------------|
-| **Operating Systems**              | ![Apple](https://img.shields.io/badge/APPLE-000000?logo=apple&logoColor=white&style=for-the-badge) ![Linux](https://img.shields.io/badge/LINUX-fcc624?logo=linux&logoColor=black&style=for-the-badge) ![Windows](https://img.shields.io/badge/WINDOWS-0078d4?logo=windows&logoColor=white&style=for-the-badge) |
-| **DevOps & CI/CD**                 | ![Git](https://img.shields.io/badge/GIT-f05032?logo=git&logoColor=white&style=for-the-badge) ![GitHub](https://img.shields.io/badge/GITHUB-181717?logo=github&logoColor=white&style=for-the-badge) ![Docker](https://img.shields.io/badge/DOCKER-2496ED?logo=docker&logoColor=white&style=for-the-badge) |
-| **Programming Languages & Libraries** | ![Python](https://img.shields.io/badge/PYTHON-3776ab?logo=python&logoColor=white&style=for-the-badge) ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=mysql&logoColor=white&style=for-the-badge) ![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white&style=for-the-badge) ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white&style=for-the-badge) ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?logo=pytest&logoColor=white&style=for-the-badge) |
-| **Machine Learning & AI Frameworks** | ![Scikit-learn](https://img.shields.io/badge/ScikitLearn-F7931E?logo=scikitlearn&logoColor=white&style=for-the-badge) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white&style=for-the-badge)|
-| **Big Data & Data Engineering**    | ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?logo=apache-spark&logoColor=white&style=for-the-badge)|
-| **Cloud Platforms & Services**     | ![Azure](https://img.shields.io/badge/Azure-0089D6?logo=microsoft-azure&logoColor=white&style=for-the-badge) ![AWS](https://img.shields.io/badge/AWS-FF9900?logo=amazon-aws&logoColor=white&style=for-the-badge) ![GCP](https://img.shields.io/badge/GCP-4285F4?logo=google-cloud&logoColor=white&style=for-the-badge)|
-| **Web Development & APIs**         | ![HTML5](https://img.shields.io/badge/HTML5-e34f26?logo=html5&logoColor=white&style=for-the-badge) ![Django](https://img.shields.io/badge/DJANGO-092E20?logo=django&logoColor=white&style=for-the-badge) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white&style=for-the-badge) ![FastAPI](https://img.shields.io/badge/FASTAPI-009688?logo=fastapi&logoColor=white&style=for-the-badge) ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) |
-| **Databases & ORMs**               | ![MySQL](https://img.shields.io/badge/MYSQL-4479A1?logo=mysql&logoColor=white&style=for-the-badge) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?logo=postgresql&logoColor=white&style=for-the-badge) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white&style=for-the-badge) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) |
-| **Data Scraping & Automation**      | ![Scrapy](https://img.shields.io/badge/Scrapy-88CCFF?logo=scrapy&logoColor=black&style=for-the-badge) ![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-4B8BBE?logo=python&logoColor=white&style=for-the-badge) |
-| **Agile Methodologies & Tools**     | ![Scrum](https://img.shields.io/badge/Scrum-6DB33F?logo=scrumalliance&logoColor=white&style=for-the-badge) ![Kanban](https://img.shields.io/badge/Kanban-0079BF?logo=trello&logoColor=white&style=for-the-badge) ![JIRA](https://img.shields.io/badge/JIRA-0052CC?logo=jira&logoColor=white&style=for-the-badge) |
+![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square&logoColor=white&logo=microsoftazure) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logoColor=white&logo=amazonwebservices) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-3367D6?style=flat-square&logoColor=white&logo=googlecloud) ![Docker](https://img.shields.io/badge/Docker-1876AA?style=flat-square&logoColor=white&logo=docker) ![Docker Compose](https://img.shields.io/badge/Docker%20Compose-1876AA?style=flat-square&logoColor=white&logo=docker) ![Linux](https://img.shields.io/badge/Linux-F4C329?style=flat-square&logoColor=black&logo=linux)
 
+### Software Engineering & APIs
 
-## Statistics
+![FastAPI](https://img.shields.io/badge/FastAPI-007D70?style=flat-square&logoColor=white&logo=fastapi) ![Django](https://img.shields.io/badge/Django-124734?style=flat-square&logoColor=white&logo=django) ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logoColor=white&logo=c) ![JavaScript](https://img.shields.io/badge/JavaScript-E8C329?style=flat-square&logoColor=black&logo=javascript) ![HTML5](https://img.shields.io/badge/HTML5-C74020?style=flat-square&logoColor=white&logo=html5) ![CSS3](https://img.shields.io/badge/CSS3-2359A1?style=flat-square&logoColor=white&logo=css) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-007E90?style=flat-square&logoColor=white&logo=tailwindcss)
 
-<br>
+### Testing, CI/CD & Collaboration
 
-<p align="center">
-    <a href="https://github.com/khadaassi/github-readme-stats" target="_blank"><img height="145em" src="https://github-readme-stats.vercel.app/api?username=khadaassi&bg_color=00000000&hide_border=true&hide_title=true&hide=contribs" alt="GitHub statistics"></a>
-    <a href="https://github.com/anuraghazra/github-readme-stats" target="_blank" target="_blank"><img height="145em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khadaassi&layout=compact&bg_color=00000000&hide_border=true&hide_title=true&hide=shaderlab"></a>
-</p>
+![Git](https://img.shields.io/badge/Git-C33E24?style=flat-square&logoColor=white&logo=git) ![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logoColor=white&logo=github) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-1B67A8?style=flat-square&logoColor=white&logo=githubactions) ![Pytest](https://img.shields.io/badge/Pytest-27709C?style=flat-square&logoColor=white&logo=pytest) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logoColor=white&logo=jira) ![Scrum](https://img.shields.io/badge/Scrum-44556A?style=flat-square&logoColor=white) ![Kanban](https://img.shields.io/badge/Kanban-36766B?style=flat-square&logoColor=white)
 
-## How to reach me
-<div>
-<a href = "mailto: aassikhadija@gmail.com"><img loading="lazy" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-<a href="https://www.linkedin.com/in/khadija-aassi" target="_blank">
-  <img loading="lazy" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge" />
-</a>  
+### Machine Learning & AI
+
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-C85F10?style=flat-square&logoColor=white&logo=scikitlearn) ![TensorFlow](https://img.shields.io/badge/TensorFlow-C45500?style=flat-square&logoColor=white&logo=tensorflow) ![PyTorch](https://img.shields.io/badge/PyTorch-BB3D2B?style=flat-square&logoColor=white&logo=pytorch) ![Keras](https://img.shields.io/badge/Keras-B70000?style=flat-square&logoColor=white&logo=keras) ![LangChain](https://img.shields.io/badge/LangChain-1D4B43?style=flat-square&logoColor=white&logo=langchain) ![LangGraph](https://img.shields.io/badge/LangGraph-284D42?style=flat-square&logoColor=white&logo=langgraph) ![ChromaDB](https://img.shields.io/badge/ChromaDB-71558E?style=flat-square&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-3A343B?style=flat-square&logoColor=white&logo=ollama)
+
+### Operating Systems & Tools
+
+![macOS](https://img.shields.io/badge/macOS-414141?style=flat-square&logoColor=white&logo=apple) ![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logoColor=white&logo=windows) ![VS Code](https://img.shields.io/badge/VS%20Code-2276AB?style=flat-square&logoColor=white&logo=visualstudiocode)
+
+## Certifications & achievements
+
+- **Data & AI — Professional certification in AI development** — RNCP 37827 · Level 6 · 2026
+- **Microsoft Certified: Azure Fundamentals** — AZ-900
+- **Microsoft Certified: Azure AI Fundamentals** — AI-900
+- **Women in GenAI 2024** — Finalist
+
+## GitHub statistics
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=khadaassi&show_icons=true&hide_border=true&bg_color=00000000&title_color=E3A0B1&icon_color=E3A0B1&text_color=F3E7DF">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=khadaassi&show_icons=true&hide_border=true&bg_color=00000000&title_color=8E304F&icon_color=8E304F&text_color=333333">
+  <img alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=khadaassi&show_icons=true&hide_border=true&bg_color=00000000&title_color=8E304F&icon_color=8E304F&text_color=333333" height="165">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=khadaassi&layout=compact&hide_border=true&bg_color=00000000&title_color=E3A0B1&text_color=F3E7DF&hide=shaderlab">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=khadaassi&layout=compact&hide_border=true&bg_color=00000000&title_color=8E304F&text_color=333333&hide=shaderlab">
+  <img alt="Most-used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khadaassi&layout=compact&hide_border=true&bg_color=00000000&title_color=8E304F&text_color=333333&hide=shaderlab" height="165">
+</picture>
+
 </div>
 
+## Let’s connect
 
-##
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white&logo=linkedin)](https://www.linkedin.com/in/khadija-aassi) [![Email](https://img.shields.io/badge/Email-8E304F?style=for-the-badge&logoColor=white&logo=gmail)](mailto:aassikhadija@gmail.com)
 
 <p align="right">
-    <a href="https://shields.io/" target="_blank"><img alt="GitHub followers" src="https://img.shields.io/github/followers/khadaassi?style=flat&label=Followers" alt="GitHub followers badge"></a>
-    <a href="https://shields.io/" target="_blank"><img alt="GitHub Org's stars" src="https://img.shields.io/github/stars/khadaassi?style=flat&label=Stars" alt="GitHub stars badge"></a>
-    <a href="https://github.com/antonkomarev/github-profile-views-counter/" target=_blank"><img src="https://komarev.com/ghpvc/?username=khadaassi&label=Views" alt="GitHub views badge"></a>
+  <img alt="GitHub followers" src="https://img.shields.io/github/followers/khadaassi?style=flat-square&label=Followers">
+  <img alt="GitHub stars" src="https://img.shields.io/github/stars/khadaassi?style=flat-square&label=Stars">
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=khadaassi&color=8e304f&style=flat-square&label=Views">
 </p>
